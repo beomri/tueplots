@@ -170,3 +170,48 @@ paultol_light = np.array(
 
 From Paul Tol's website: https://sronpersonalpages.nl/~pault/.
 """
+
+
+viscid_colorblind = np.array(
+    [
+        "004358",
+        "FD7400",
+        "3DA88E",
+        "83522B",
+        "00D4FD",
+        "E2D893",
+    ]
+)
+"""
+Color palette designed for individuals with color vision deficiencies.
+
+From  https://viscid-hub.github.io/Viscid-docs/docs/dev/index.html
+"""
+
+rdbu_r = np.array(
+    [
+        "67001f",
+        "b2182b",
+        "d6604d",
+        "f4a582",
+        "fddbc7",
+        "d1e5f0",
+        "92c5de",
+        "4393c3",
+        "2166ac",
+        "053061",
+    ]
+)
+"""Uniformly spaced colors from matplotlib's RdBu_r colormap."""
+viridis = np.array(
+    [
+        "440154",
+        "482677",
+        "404387",
+        "2a788e",
+        "22a884",
+        "7ad151",
+        "fde725",
+    ]
+)
+"""Uniformly spaced colors from matplotlib's viridis colormap."""
